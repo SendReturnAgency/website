@@ -2124,3 +2124,6 @@ body:has(dialog[open]) .site-sound { visibility: hidden; }
     bottom: calc(16px + env(safe-area-inset-bottom, 0px));
   }
 }
+
+/* Profiles without supplied booking/social/music links show no empty actions. */
+.profile-links [hidden] { display: none; }

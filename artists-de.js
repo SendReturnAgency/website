@@ -2,6 +2,16 @@
   // Artist profile content and booking links. No audio player is included.
   const artists = [
     {
+      "id": "guaved",
+      "booking": "https://forms.cloud.microsoft/e/rKGZBmv2tv",
+      "name": "Guaved",
+      "genres": "Melodic House",
+      "based": "Switzerland",
+      "instagram": "",
+      "music": "",
+      "bio": "Guaved is a Swiss DJ and producer whose sound centers on Melodic House, layered with Afro-inspired textures and deeply influenced by his African heritage. Combining emotional melodies, captivating grooves and energetic rhythms, he has developed a distinctive sound that reflects both his cultural roots and creative identity. With over 4 million streams across his releases, Guaved is steadily making his mark on the international electronic music scene. Known for his high-energy sets and innovative productions, he continues to push his sound forward and connect with audiences worldwide. Based in Switzerland, Guaved plays weekly bookings across the country and is now expanding his sets beyond Swiss borders, including performances in Germany, Turkey and Egypt."
+    },
+    {
       id: "manuel-moreno",
       booking: "https://forms.cloud.microsoft/e/2b4k9RSfFY",
       name: "Manuel Moreno",
@@ -56,9 +66,14 @@
       location.textContent = artist.based ? "Standort: " + artist.based : "";
       location.hidden = !artist.based;
       artistDialog.querySelector(".profile-bio").textContent = artist.bio;
-      artistDialog.querySelector(".profile-book").href =
-        artist.booking;
-      artistDialog.querySelector(".profile-instagram").href = artist.instagram;
+      const booking = artistDialog.querySelector(".profile-book");
+      booking.hidden = !artist.booking;
+      if (artist.booking) booking.href = artist.booking;
+      else booking.removeAttribute("href");
+      const instagram = artistDialog.querySelector(".profile-instagram");
+      instagram.hidden = !artist.instagram;
+      if (artist.instagram) instagram.href = artist.instagram;
+      else instagram.removeAttribute("href");
       const music = artistDialog.querySelector(".profile-music");
       music.hidden = !artist.music;
       if (artist.music) music.href = artist.music;
