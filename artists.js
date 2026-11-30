@@ -7,8 +7,8 @@
       "name": "Guaved",
       "genres": "Melodic House",
       "based": "Switzerland",
-      "instagram": "",
-      "music": "",
+      "instagram": "https://www.instagram.com/guaved/",
+      "music": "https://open.spotify.com/artist/4UKTmKVCyMBoLKqQngeh8g",
       "bio": "Guaved is a Swiss DJ and producer whose sound centers on Melodic House, layered with Afro-inspired textures and deeply influenced by his African heritage. Combining emotional melodies, captivating grooves and energetic rhythms, he has developed a distinctive sound that reflects both his cultural roots and creative identity. With over 4 million streams across his releases, Guaved is steadily making his mark on the international electronic music scene. Known for his high-energy sets and innovative productions, he continues to push his sound forward and connect with audiences worldwide. Based in Switzerland, Guaved plays weekly bookings across the country and is now expanding his sets beyond Swiss borders, including performances in Germany, Turkey and Egypt."
     },
     {
