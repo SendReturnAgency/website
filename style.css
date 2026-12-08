@@ -2127,3 +2127,47 @@ body:has(dialog[open]) .site-sound { visibility: hidden; }
 
 /* Profiles without supplied booking/social/music links show no empty actions. */
 .profile-links [hidden] { display: none; }
+/* Team and Culture News */
+.team-section { padding-block:80px; border-top:1px solid var(--line); }
+.team-section h2 { font-size:clamp(36px,5vw,72px); margin-bottom:36px; }
+.team-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px; }
+.team-member { min-width:0; }
+.team-member img { width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; display:block; margin-bottom:24px; }
+.team-member h3 { font-size:clamp(24px,2.5vw,36px); margin:0 0 8px; }
+.team-member p { color:var(--muted); line-height:1.65; }
+.team-member .team-role { color:var(--text); font-weight:600; margin:0 0 16px; }
+.team-member a:hover,.news-card a:hover { color:var(--accent); }
+.header .agency-menu { display:contents; }
+.header .agency-menu>summary { display:none; }
+.header .agency-menu-items { display:flex; align-items:center; gap:24px; }
+.culture-news { padding-top:160px; padding-bottom:100px; min-height:70vh; }
+.culture-news h1 { font-size:clamp(38px,6vw,80px); max-width:1000px; margin:0 0 64px; }
+.news-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; }
+.news-card { border-top:1px solid var(--line); padding-top:24px; min-width:0; }
+.news-card h2 { font-size:clamp(26px,3vw,40px); line-height:1.15; margin:16px 0; }
+.news-card p { color:var(--muted); line-height:1.65; }
+.news-card time { color:var(--muted); font-size:13px; }
+@media(max-width:1100px) {
+ .header .agency-menu { display:block; position:relative; }
+ .header .agency-menu>summary { display:flex; align-items:center; min-height:44px; cursor:pointer; list-style:none; font-size:12px; }
+ .header .agency-menu>summary::-webkit-details-marker { display:none; }
+ .header .agency-menu>summary::after { content:' +'; margin-left:6px; }
+ .header .agency-menu[open]>summary::after { content:' −'; }
+ .header .agency-menu .agency-menu-items { display:none; }
+ .header .agency-menu[open] .agency-menu-items { display:flex; position:absolute; top:100%; right:0; min-width:200px; flex-direction:column; align-items:stretch; gap:0; padding:12px; background:var(--bg); border:1px solid var(--line); z-index:100; }
+ .header .agency-menu-items>a { display:block; padding:14px; }
+ .team-grid { gap:24px; }
+}
+@media(max-width:700px) {
+ .team-grid,.news-grid { grid-template-columns:1fr; }
+ .team-member { margin-bottom:24px; }
+ .team-member img { max-height:520px; }
+ .team-section { padding-block:56px; }
+ .header .nav.agency-nav { grid-template-columns:minmax(70px,1fr) max-content; gap:8px; }
+ .header .agency-nav .logo { max-width:120px; }
+ .header .agency-nav>.navlinks { gap:6px; }
+ .header .agency-nav .language-switch { gap:2px; font-size:10px; }
+ .header .agency-nav .language-switch a { min-width:22px; }
+ .header .agency-nav .navlinks>.pill { font-size:10px; padding:10px 8px; gap:5px; }
+ .culture-news { padding-top:130px; }
+}
