@@ -49,7 +49,7 @@
       genres: "Melodic House / Techno",
       based: "Zurich",
       instagram: "https://www.instagram.com/aiia.music_/",
-      music: "",
+      music: "https://open.spotify.com/artist/595Iv3wjBgWQTpbv1zQQjM",
       bio: "AIIA is an electronic DJ duo based in Zurich. Bringing together over a decade of experience behind the decks, the project combines technical depth with a fresh, evolving perspective. Their sound moves between melodic atmosphere and driving rhythms, guided by instinct, precision and a deep understanding of the dancefloor. AIIA builds sets that are focused, fluid and intentional — designed for dancefloors that value both depth and momentum.",
     },
   ];
